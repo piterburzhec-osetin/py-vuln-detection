@@ -1,0 +1,123 @@
+{
+  "split": "validation",
+  "train_size": 1726,
+  "validation_size": 370,
+  "train_ast_failures": 17,
+  "validation_ast_failures": 4,
+  "logreg_ast": {
+    "params": {
+      "C": 1.0
+    },
+    "threshold": 0.26721329552767936,
+    "average_precision": 0.5215475921521461,
+    "roc_auc": 0.5253761869978086,
+    "precision": 0.5055555555555555,
+    "recall": 0.9837837837837838,
+    "f1": 0.6678899082568808,
+    "trials": [
+      {
+        "params": {
+          "C": 0.01
+        },
+        "average_precision": 0.5206144110516809
+      },
+      {
+        "params": {
+          "C": 0.1
+        },
+        "average_precision": 0.5168004582013197
+      },
+      {
+        "params": {
+          "C": 1.0
+        },
+        "average_precision": 0.5215475921521461
+      },
+      {
+        "params": {
+          "C": 10.0
+        },
+        "average_precision": 0.5207448941151848
+      }
+    ]
+  },
+  "gradient_boosting_ast": {
+    "params": {
+      "max_leaf_nodes": 7,
+      "learning_rate": 0.1,
+      "max_iter": 100
+    },
+    "threshold": 0.25300842419166203,
+    "average_precision": 0.5413828151847822,
+    "roc_auc": 0.5270124178232287,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "trials": [
+      {
+        "params": {
+          "max_leaf_nodes": 7,
+          "learning_rate": 0.05,
+          "max_iter": 50
+        },
+        "average_precision": 0.5339899631873984
+      },
+      {
+        "params": {
+          "max_leaf_nodes": 7,
+          "learning_rate": 0.05,
+          "max_iter": 100
+        },
+        "average_precision": 0.5335196839716246
+      },
+      {
+        "params": {
+          "max_leaf_nodes": 7,
+          "learning_rate": 0.1,
+          "max_iter": 50
+        },
+        "average_precision": 0.5309059416674203
+      },
+      {
+        "params": {
+          "max_leaf_nodes": 7,
+          "learning_rate": 0.1,
+          "max_iter": 100
+        },
+        "average_precision": 0.5413828151847822
+      },
+      {
+        "params": {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 50
+        },
+        "average_precision": 0.5219448251366321
+      },
+      {
+        "params": {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 100
+        },
+        "average_precision": 0.5355484424527748
+      },
+      {
+        "params": {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.1,
+          "max_iter": 50
+        },
+        "average_precision": 0.5287673779045963
+      },
+      {
+        "params": {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.1,
+          "max_iter": 100
+        },
+        "average_precision": 0.5343596537268944
+      }
+    ]
+  }
+}

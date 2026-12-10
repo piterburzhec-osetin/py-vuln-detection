@@ -1,0 +1,104 @@
+{
+  "model": "gin_ast",
+  "split": "validation",
+  "train_size": 1726,
+  "validation_size": 370,
+  "train_ast_failures": 17,
+  "validation_ast_failures": 4,
+  "seed": 42,
+  "params": {
+    "layers": 3,
+    "epochs": 4,
+    "hidden_size": 32,
+    "learning_rate": 0.001,
+    "batch_size": 16
+  },
+  "threshold": 0.48025497794151306,
+  "average_precision": 0.5297213920047236,
+  "roc_auc": 0.5337034331628926,
+  "precision": 0.5,
+  "recall": 1.0,
+  "f1": 0.6666666666666666,
+  "trials": [
+    {
+      "layers": 2,
+      "epoch": 1,
+      "average_precision": 0.5018101961067181
+    },
+    {
+      "layers": 2,
+      "epoch": 2,
+      "average_precision": 0.526196308388142
+    },
+    {
+      "layers": 2,
+      "epoch": 3,
+      "average_precision": 0.5192663165647198
+    },
+    {
+      "layers": 2,
+      "epoch": 4,
+      "average_precision": 0.5251000712921323
+    },
+    {
+      "layers": 2,
+      "epoch": 5,
+      "average_precision": 0.525277004753019
+    },
+    {
+      "layers": 2,
+      "epoch": 6,
+      "average_precision": 0.524646715546096
+    },
+    {
+      "layers": 2,
+      "epoch": 7,
+      "average_precision": 0.5252411254144056
+    },
+    {
+      "layers": 2,
+      "epoch": 8,
+      "average_precision": 0.5245129830493779
+    },
+    {
+      "layers": 3,
+      "epoch": 1,
+      "average_precision": 0.5082691780074508
+    },
+    {
+      "layers": 3,
+      "epoch": 2,
+      "average_precision": 0.5170711422977269
+    },
+    {
+      "layers": 3,
+      "epoch": 3,
+      "average_precision": 0.52808016787618
+    },
+    {
+      "layers": 3,
+      "epoch": 4,
+      "average_precision": 0.5297213920047236
+    },
+    {
+      "layers": 3,
+      "epoch": 5,
+      "average_precision": 0.5229689624256827
+    },
+    {
+      "layers": 3,
+      "epoch": 6,
+      "average_precision": 0.5225722122479501
+    },
+    {
+      "layers": 3,
+      "epoch": 7,
+      "average_precision": 0.5227583130054132
+    },
+    {
+      "layers": 3,
+      "epoch": 8,
+      "average_precision": 0.5233489283673158
+    }
+  ]
+}

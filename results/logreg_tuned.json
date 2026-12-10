@@ -1,0 +1,33 @@
+{
+  "model": "logistic_regression_tfidf",
+  "split": "validation",
+  "train_size": 1726,
+  "validation_size": 370,
+  "params": {
+    "C": 10.0
+  },
+  "threshold": 0.056821753170193355,
+  "average_precision": 0.5741017360630187,
+  "roc_auc": 0.5541709276844412,
+  "precision": 0.5013550135501355,
+  "recall": 1.0,
+  "f1": 0.6678700361010831,
+  "trials": [
+    {
+      "C": 0.01,
+      "average_precision": 0.5397697143930533
+    },
+    {
+      "C": 0.1,
+      "average_precision": 0.5427875413698988
+    },
+    {
+      "C": 1.0,
+      "average_precision": 0.5624938846631351
+    },
+    {
+      "C": 10.0,
+      "average_precision": 0.5741017360630187
+    }
+  ]
+}

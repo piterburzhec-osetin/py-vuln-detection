@@ -1,0 +1,37 @@
+{
+  "model": "frozen_codebert_logreg",
+  "checkpoint": "models/codebert-base",
+  "split": "validation",
+  "train_size": 1726,
+  "validation_size": 370,
+  "max_length": 512,
+  "train_truncated": 780,
+  "validation_truncated": 190,
+  "params": {
+    "C": 1.0
+  },
+  "threshold": 0.017766853794455528,
+  "average_precision": 0.5499968472421786,
+  "roc_auc": 0.5466764061358657,
+  "precision": 0.509915014164306,
+  "recall": 0.972972972972973,
+  "f1": 0.6691449814126395,
+  "trials": [
+    {
+      "C": 0.01,
+      "average_precision": 0.5454075004164967
+    },
+    {
+      "C": 0.1,
+      "average_precision": 0.5456739884645156
+    },
+    {
+      "C": 1.0,
+      "average_precision": 0.5499968472421786
+    },
+    {
+      "C": 10.0,
+      "average_precision": 0.5409103757250017
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "split": "test",
+  "train_size": 1726,
+  "test_size": 370,
+  "always_positive": {
+    "threshold": 0.5,
+    "average_precision": 0.5,
+    "roc_auc": 0.5,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666
+  },
+  "models": {
+    "logreg_tfidf": {
+      "params": {
+        "C": 10.0
+      },
+      "threshold": 0.056821753170193355,
+      "average_precision": 0.5610263721339981,
+      "roc_auc": 0.5412710007304602,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    "logreg_ast": {
+      "params": {
+        "C": 1.0
+      },
+      "threshold": 0.26721329552767936,
+      "average_precision": 0.5120924138883278,
+      "roc_auc": 0.5069978086194302,
+      "precision": 0.5041551246537396,
+      "recall": 0.9837837837837838,
+      "f1": 0.6666666666666666
+    },
+    "gradient_boosting_ast": {
+      "params": {
+        "max_leaf_nodes": 7,
+        "learning_rate": 0.1,
+        "max_iter": 100
+      },
+      "threshold": 0.25300842419166203,
+      "average_precision": 0.5387482309064514,
+      "roc_auc": 0.5444704163623082,
+      "precision": 0.5013550135501355,
+      "recall": 1.0,
+      "f1": 0.6678700361010831
+    },
+    "bilstm": {
+      "params": {
+        "hidden_size": 64,
+        "epochs": 3,
+        "embedding_size": 64,
+        "batch_size": 32,
+        "learning_rate": 0.001
+      },
+      "threshold": 0.489123672246933,
+      "average_precision": 0.5057203121490528,
+      "roc_auc": 0.5146968590211835,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    "gin_ast": {
+      "params": {
+        "layers": 3,
+        "epochs": 4,
+        "hidden_size": 32,
+        "learning_rate": 0.001,
+        "batch_size": 16
+      },
+      "threshold": 0.48025497794151306,
+      "average_precision": 0.5142040055928466,
+      "roc_auc": 0.5123301680058437,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    }
+  }
+}

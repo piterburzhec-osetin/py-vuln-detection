@@ -1,0 +1,26 @@
+{
+  "split": "test",
+  "train_size": 1726,
+  "test_size": 370,
+  "always_positive": {
+    "threshold": 0.5,
+    "average_precision": 0.5,
+    "roc_auc": 0.5,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666
+  },
+  "models": {
+    "codebert": {
+      "params": {
+        "C": 1.0
+      },
+      "threshold": 0.017766853794455528,
+      "average_precision": 0.5670585602788172,
+      "roc_auc": 0.5494667640613586,
+      "precision": 0.5,
+      "recall": 0.9567567567567568,
+      "f1": 0.6567717996289425
+    }
+  }
+}
